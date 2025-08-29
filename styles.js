@@ -1,0 +1,98 @@
+import { StyleSheet } from 'react-native';
+import { theme } from './theme';
+
+export const styles = StyleSheet.create({
+  safeArea: { flex: 1, backgroundColor: theme.colors.bg },
+  container: {
+    flex: 1,
+    padding: 20,
+    gap: 16,
+    justifyContent: 'center',
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: '700',
+    color: theme.colors.text,
+    textAlign: 'center',
+    marginBottom: 8,
+  },
+  card: {
+    backgroundColor: theme.colors.surface,
+    borderRadius: 16,
+    padding: 16,
+    gap: 10,
+    shadowColor: '#000',
+    shadowOpacity: 0.2,
+    shadowRadius: 12,
+    shadowOffset: { width: 0, height: 6 },
+    elevation: 6,
+    borderWidth: 1,
+    borderColor: theme.colors.border,
+  },
+  label: { color: '#c9d1d9', fontWeight: '600' },
+  input: {
+    backgroundColor: theme.colors.surfaceAlt,
+    color: theme.colors.text,
+    borderWidth: 1,
+    borderColor: theme.colors.border,
+    borderRadius: theme.radius,
+    paddingHorizontal: 12,
+    paddingVertical: 10,
+    fontSize: 16,
+    marginBottom: 8,
+  },
+  inputError: { borderColor: theme.colors.danger },
+  errorText: {
+    color: theme.colors.danger,
+    fontSize: 14,
+    marginBottom: 4,
+    fontWeight: '500',
+  },
+  row: {
+    flexDirection: 'row',
+    gap: 12,
+  },
+  buttonPrimary: {
+    flex: 1,
+    backgroundColor: theme.colors.primary,
+    paddingVertical: 12,
+    borderRadius: theme.radius,
+    alignItems: 'center',
+  },
+  buttonPressed: { transform: [{ scale: 0.97 }] },
+  buttonPrimaryText: {
+    color: '#ffffff',
+    fontWeight: '600',
+    fontSize: 16,
+  },
+  buttonSecondary: {
+    flex: 1,
+    backgroundColor: theme.colors.secondary,
+    paddingVertical: 12,
+    borderRadius: theme.radius,
+    alignItems: 'center',
+  },
+  buttonSecondaryPressed: { backgroundColor: theme.colors.secondaryActive },
+  buttonSecondaryText: {
+    color: theme.colors.text,
+    fontWeight: '600',
+    fontSize: 16,
+  },
+  resultLabel: {
+    color: theme.colors.textMuted,
+    fontSize: 12,
+    fontWeight: '700',
+    textTransform: 'uppercase',
+    letterSpacing: 1,
+  },
+  resultValue: {
+    color: theme.colors.text,
+    fontSize: 22,
+    fontWeight: '700',
+  },
+  hint: {
+    color: theme.colors.textMuted,
+    textAlign: 'center',
+    fontSize: 12,
+  },
+});
